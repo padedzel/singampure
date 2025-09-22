@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservas - Singampur</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/themes/material_red.css">
+    <!-- Flatpickr JS -->
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <!-- Español -->
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr/dist/l10n/es.js"></script>
+</head>
+<body>
+    <!-- Encabezado de la página de reservas -->
+    <header class="header-reservas">
+        <a href="index.html">
+            <img src="Img/logo2.png" alt="Logo del restaurante" class="logo-resta">
+        </a>
+        <h1>Reservas</h1>
+    </header>
+
+  <!-- Sección introductoria -->
+    
+    <section class="intro-reservas-container">
+        <h2>Haz tu reserva aquí</h2>
+        <p>
+            Las cocciones lentas y una carta seleccionada de vinos y cocteles 
+            invitan sin pretensiones a pasar un momento de día inolvidable.  
+            Nuestro nuevo nombre es <strong>SINGAMPUR</strong> y lo encuentras únicamente en Medellín. ¡Visítanos!
+        </p>
+    </section>
+
+
+    <!-- Sección de mesas -->
+    <section class="container-formulario-reserva">
+        <h2>Realizar una reserva</h2>
+        <form id="reservationForm">
+  <div class="reservation-form">
+      <div class="form-group">
+          <label for="reservationDate">Selecciona la fecha:</label>
+          <input type="text" id="reservationDate" required>
+      </div>
+      <div class="form-group">
+          <label for="customerName">Tu nombre:</label>
+          <input type="text" id="customerName" placeholder="Escribe tu nombre" required>
+      </div>
+      <div class="form-group">
+          <label for="reservationTime">Selecciona la hora:</label>
+          <select id="reservationTime" required></select>
+      </div>
+  </div>
+</form>
+
+    </section>
+    <img src="Img/restaurant-table-set-up-for-dinner-2022-11-15-21-05-15-utc-scaled.jpg" alt="fondo-reservas" class="fondo-reservas">
+
+
+    <!-- Sección de mesas (oculta al inicio) -->
+    <div class="mesas-wrapper" id="mesasWrapper" style="display:none;">
+    
+    <!-- Sección Mesas Disponibles -->
+    <section class="container mesas-section" id="mesasSection">
+        <h2>Mesas disponibles</h2>
+        <article class="mesas">
+            <h3>Disponibles</h3>
+            <div id="availableTables" class="tables-list"></div>
+        </article>
+        <article class="mesas">
+            <h3>selecciona la mesa para reservar</h3>
+            <div id="occupiedTables" class="tables-list"></div>
+        </article>
+    </section>
+
+  <!-- Sección Mesas No Disponibles -->
+    <section class="container mesas-section" id="noMesasSection">
+        <h2>Mesas no disponibles</h2>
+        <article class="mesas">
+            <h3>Ya reservadas</h3>
+            <div id="notAvailableTables" class="tables-list"></div>
+        </article>
+    </section>
+
+    </div>
+
+    
+        
+            
+
+
+    <!-- Generar reporte -->
+    <section class="container-reporte-reservas">
+       <h2>Emitir reporte de reservas</h2>
+       <button id="reportButton" type="button">Generar reporte</button>
+       <pre id="reportOutput"></pre>
+    </section>
+
+    <script src="java.js"defer></script>
+</body>
+</html>

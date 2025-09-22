@@ -1,0 +1,507 @@
+
+
+/* ------------------------
+   ESTILOS GENERALES
+------------------------- */
+body {  
+    font-family: Arial, sans-serif;
+    background-color: rgb(255, 255, 255);
+    margin: 0;
+    padding: 0;
+    /*background: url('img/superficie-de-madera.jpg') no-repeat center center fixed;
+    background-size: 1919px 1000px;*/
+}
+ 
+/* Barra de navegacion superior */
+
+
+/* ------------------------
+   LOGO
+------------------------- */
+.logo-resta {
+    position: absolute;
+    left: 50px;
+    top: 70%;
+    transform: translateY(-50%);
+    height: 250px;
+    width: auto;
+}
+
+/* ------------------------
+   FUENTE PERSONALIZADA
+------------------------- */
+@font-face {
+    font-family: 'Vogue';
+    src: url('fonts/Vogue.ttf') format('truetype'); /* Ajusta el formato si es .otf */
+    font-weight: normal;
+    font-style: normal;
+}
+/* ------------------------
+   HEADER Y NAVBAR PRINCIPAL
+------------------------- */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 40px;
+    position: relative;
+    border-bottom: 3px solid #000000;
+    margin-bottom: none;
+}
+
+.header h1 {
+    flex: 1;
+    text-align: center;
+    font-size: 28px;
+    margin: 15px 0 0 0;
+    font-family: 'Vogue', Arial, sans-serif;
+    color: #000000;
+    user-select: none; /* Evita la selección de texto */
+
+}
+
+.navbar {
+    margin-left: auto;
+}
+
+.navbar ul {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    justify-content: flex-end;
+}
+
+.navbar li {
+    display: flex;
+    align-items: center;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #000000;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: background 0.2s;
+    display: flex;
+    align-items: center;
+}
+
+.navbar a:hover {
+    background: #ffffff;
+    box-shadow: 0 0 8px 2px rgba(0,0,0,0.4);
+}
+
+.navbar i {
+    font-size: 1.5em;
+    color: #000000;
+    padding: 0 4px;
+    transition: color 0.2s;
+}
+
+/* FIn barra de navegacion superior */
+
+
+
+
+
+
+/* Estilos para los enlaces de la barra de navegación 2 reserva / ubicacion */
+
+/* ------------------------
+   SEGUNDA NAVBAR (Reservas / Ubicación)
+------------------------- */
+.reser-ubi {
+    background: url('Img/3840x2160-2851.png') no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    padding: 500px 0;
+    background-color: #ffffff;
+    border-bottom: 3px solid #000000;
+    margin-bottom: 40px;
+}
+
+.navbar2 {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    position: absolute; 
+    top: 50%; /* Ajusta este valor para moverlo más arriba o abajo */ 
+    left: 50%; /* Centra horizontalmente */
+    transform: translate(-50%, -50%); 
+    z-index: 10; 
+    
+    padding-bottom: 10px; 
+    margin-bottom: 40px; 
+    border-bottom: none; 
+   }
+
+
+.navbar2 ul {
+    display: flex;
+    gap: 180px; /* Espacio entre los elementos */ 
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+    align-items: center;
+}
+
+.navbar2 ul li a {
+    font-size: 6rem; /* Ajustado el tamaño de la letra */
+    color: #000000; /* Color de letra (puedes cambiarlo) */ 
+    font-family: 'Vogue', Arial, sans-serif; /* Estilo de fuente */ 
+    font-weight: normal; /* Peso de la fuente */ 
+    letter-spacing: 6px; /* Espaciado entre letras (opcional) */ 
+    text-decoration: line; /* Sin subrayado */ 
+    transition: color 0.3s; /* Transición suave al cambiar color */ 
+    text-shadow: #e7e7e7 2px 2px 2px; /* Sombra para mejor visibilidad */ 
+    
+}
+
+.navbar2 ul li a:hover {
+    color: #ffffff; /* Color al pasar el mouse (opcional) */ 
+    text-shadow: #000000 1px 1px 2px; /* Sombra al pasar el mouse */
+}
+
+/*fin */
+
+
+
+/* ------------------------
+   MAIN CONTENIDO PRINCIPAL
+------------------------- */
+main {
+    max-width: 1200px;
+    margin: 40px auto;
+    background: white; 
+    padding: 20px;
+    border-radius: 5px; /* Bordes redondeados */
+    
+    min-height: 400px; /* Altura mínima para el contenido */
+    box-shadow: none rgba(0, 0, 0, 0.1); /* Sombra ligera */
+}
+main img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto 20px;
+    border-radius: 5px; /* Bordes redondeados para la imagen */
+}
+main h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #000000;
+    font-family: 'Vogue', Arial, sans-serif;
+}
+main p {
+    text-align: center;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color: #000000;
+    margin-bottom: 20px;
+
+}
+
+
+/* ------------------------
+   FOOTER
+------------------------- */
+footer {
+    margin-top: 40px;
+    width: 100%;
+    padding: 20px;
+    background-color: #000000;
+    text-align: center;
+}
+footer p {
+   font-size: 1rem;
+    color: #ffffff;
+    margin: 0;
+}
+/* Fin footer */
+
+
+
+
+
+
+/* ------------------------
+   ESTILOS DE PAGINA RESERVAS
+------------------------- */
+
+/* ================== ESTILOS GENERALES ================== */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff; /* Fondo suave */
+    margin: 0;
+    padding: 0;
+    color: #000000;
+}
+
+h1, h2, p {
+    text-align: center;
+    margin: 10px 0;
+}
+
+/* ================== CONTENEDOR ================== */
+.container {
+    max-width: 2600px;
+    max-height: 550px;     /* Ajusta este valor según necesites */
+    /* o usa height directamente */
+    height: 600px;         /* O el valor que prefieras */
+    margin: 30px auto;
+    background: #000000;
+    padding: 10px 40px;
+    border-radius: none;
+    box-shadow:  none 0 2px 12px rgba(255, 255, 255, 0.1); 
+    
+}
+
+
+
+/* ================== HEADER RESERVAS ================== */
+.header-reservas { 
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #000000;
+    padding: 28px 40px;
+    position: relative;
+    border-bottom:  2px solid #ffffff;
+}
+
+
+
+.header-reservas h1 {
+    flex: 1;
+    text-align: center;
+    font-size: 28px;
+    margin: 0;
+    font-family: 'Vogue', Arial, sans-serif;
+    color: #ffffff;
+    user-select: none; /* Evita selección de texto */
+}
+
+.header-reservas .logo-resta {
+    position: absolute;
+    left: 50px;
+    top: 70%;
+    transform: translateY(-50%);
+    height: 250px;
+    width: auto;
+}
+
+/* ================== MESAS ================== */
+.tables-list {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;    /* Centra horizontalmente */
+    align-items: center;        /* Centra verticalmente */
+    margin: none 20px 0; 
+    padding: none;         /* Más padding horizontal */
+    background-color: #000000;
+    width: 90%; 
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10px;
+}
+
+.table { 
+    width: 120px;   /* <-- Cambia aquí el tamaño */
+    height: 120px;  /* <-- Cambia aquí el tamaño */
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;  
+    background: #fafafa;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease;
+}
+
+.table:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.table img {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+    margin: 0 auto;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.mesas h3 {
+    text-align: center;
+    width: 100%;
+    margin: 20px auto;
+    position: relative;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #ce2828;
+    font-size: 1.5rem;
+    font-family: 'Vogue', Arial, sans-serif;
+}
+
+/* Nombre de mesa */
+.table-name {
+    position: absolute;
+    bottom: 40px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 1px 0;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Botón en mesa */
+.button {
+    position: absolute;
+    bottom: 8px;
+    left: 8px;
+    background-color: #c02222;
+    color: #fff;
+    border: none;
+    padding: 6px 12px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: background-color 0.2s;
+}
+
+.button:hover {
+    background-color: #c02222;
+}
+
+.fondo-reservas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -4; /* Asegura que esté detrás del contenido */
+    opacity: 0.5; /* Ajusta la opacidad para un efecto más sutil */
+}
+
+
+
+.reservation-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 300px;
+    margin: 20px auto;
+    padding: 20px;
+    background: none;
+    border-radius: 8px;
+    box-shadow: none 2px 8px rgba(0,0,0,0.1);
+}
+
+.reservation-form input,
+.reservation-form select {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.reservation-form input[type="date"],
+.reservation-form input[type="time"] {
+    color: #333;
+    background-color: #fff;
+}
+
+/* Contenedor padre con flexbox */
+.mesas-wrapper {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+/* Ambas secciones comparten animación */
+.mesas-section {
+  flex: 1;
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease;
+  max-height: 0;
+  overflow: hidden;
+}
+
+/* Cuando están activas */
+.mesas-section.active {
+  opacity: 1;
+  transform: translateY(0);
+  max-height: 1000px;
+}
+#reservationDate {
+    display: none;
+    position: center;
+}
+/* Centra el label y el calendario */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.form-group label {
+    text-align: center;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+.container-reporte-reservas {
+  display: flex;
+  flex-direction: column;   /* Apila el botón y el reporte */
+  align-items: center;      /* Centra horizontal */
+  justify-content: center;  /* Centra vertical (si tiene espacio) */
+  text-align: center;       /* Centra el texto */
+  margin: 30px auto;
+}
+
+.container-reporte-reservas button {
+  margin: 10px 0;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  background-color: #d62828; /* rojo llamativo */
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.container-reporte-reservas button:hover {
+  background-color: #a4161a; /* tono más oscuro */
+}
+
+#reportOutput {
+  display: none;       /* oculto al inicio */
+  margin-top: 15px;
+  text-align: left;
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 8px;
+  max-width: 600px;
+  white-space: pre-wrap;
+}
+
+
