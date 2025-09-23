@@ -85,7 +85,7 @@ function renderTables() {
     const tableDiv = document.createElement('div');
     tableDiv.className = 'table';
     tableDiv.innerHTML = `
-      <img src="img/detalle-mesa-1.jpg" alt="Mesa ${table.number}">
+      <Img src="Img/detalle-mesa-1.jpg" alt="Mesa ${table.number}">
       <div class="table-name">Mesa ${table.number}</div>
     `;
 
@@ -119,7 +119,7 @@ function renderNotAvailableTables() {
     const tableDiv = document.createElement('div');
     tableDiv.className = 'table occupied';
     tableDiv.innerHTML = `
-      <img src="img/64f7c08e73588.jpeg" alt="Mesa ${table.number}">
+      <Img src="Img/64f7c08e73588.jpeg" alt="Mesa ${table.number}">
       <div class="table-name">
         Mesa ${table.number} - Ocupada<br>
         Hora: ${table.time}<br>
@@ -243,3 +243,4 @@ document.addEventListener("DOMContentLoaded", () => {
     reportBtn.addEventListener("click", generateReport);
   }
 });
+
