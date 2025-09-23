@@ -119,7 +119,7 @@ function renderNotAvailableTables() {
     const tableDiv = document.createElement('div');
     tableDiv.className = 'table occupied';
     tableDiv.innerHTML = `
-      <Img src="Img/64f7c08e73588.jpeg" alt="Mesa ${table.number}">
+      <img src="Img/sala-restaurante-atocha.jpg" alt="Mesa ${table.number}">
       <div class="table-name">
         Mesa ${table.number} - Ocupada<br>
         Hora: ${table.time}<br>
@@ -243,4 +243,5 @@ document.addEventListener("DOMContentLoaded", () => {
     reportBtn.addEventListener("click", generateReport);
   }
 });
+
 
